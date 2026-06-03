@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS IoT Smart Campus Monitoring System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AWS IoT Dashboard</div>
+  <h1>Smart Campus Monitoring System</h1>
+  <p>Real-Time Environmental Monitoring using AWS Cloud & IoT</p>
+</header>
+
+<section class="top-info">
+  <div><h3>Device ID</h3><p>SCMS-ESP32-001</p></div>
+  <div><h3>Cloud Platform</h3><p>AWS IoT Core</p></div>
+  <div><h3>Live Clock</h3><p id="time">--:--:--</p></div>
+  <div><h3>Sensor Health</h3><p id="health">98%</p></div>
+</section>
+
+<section class="dashboard">
+  <div class="card">
+    <h2>🌡 Temperature</h2>
+    <h3 id="temperature">28°C</h3>
+    <span id="tempStatus">Normal</span>
+  </div>
+
+  <div class="card">
+    <h2>💧 Humidity</h2>
+    <h3 id="humidity">65%</h3>
+    <span id="humidityStatus">Stable</span>
+  </div>
+
+  <div class="card">
+    <h2>🌬 Air Quality</h2>
+    <h3 id="airQuality">Good</h3>
+    <span id="airStatus">Safe</span>
+  </div>
+
+  <div class="card">
+    <h2>📍 Location</h2>
+    <h3 id="location">Library Block</h3>
+    <span>Active Zone</span>
+  </div>
+</section>
+
+<section class="status-box">
+  <h2>System Status</h2>
+  <p id="status">✅ All IoT Sensors Active and Working Normally</p>
+</section>
+
+<section class="chart-section">
+  <h2>Sensor Analytics</h2>
+  <div class="chart-row">
+    <div class="bar-card">
+      <p>Temperature Level</p>
+      <div class="bar-bg"><div id="tempBar" class="bar-fill"></div></div>
+    </div>
+    <div class="bar-card">
+      <p>Humidity Level</p>
+      <div class="bar-bg"><div id="humidityBar" class="bar-fill"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="overview">
+  <h2>Project Overview</h2>
+  <p>
+    This project monitors campus environmental conditions such as temperature,
+    humidity and air quality using IoT sensors and AWS Cloud services. Sensor data
+    is processed through AWS IoT architecture and displayed on a real-time web dashboard.
+  </p>
+
+  <h2>AWS Architecture</h2>
+  <p class="architecture">
+    IoT Sensors → AWS IoT Core → AWS Lambda → DynamoDB → Web Dashboard
+  </p>
+
+  <div class="architecture-box">
+    <div>ESP32 Sensors</div>
+    <span>→</span>
+
+    <div>AWS IoT Core</div>
+    <span>→</span>
+
+    <div>AWS Lambda</div>
+    <span>→</span>
+
+    <div>DynamoDB</div>
+    <span>→</span>
+
+    <div>Web Dashboard</div>
+</div>
+</section>
+
+<section class="services">
+  <h2>AWS Services Used</h2>
+  <div class="service-container">
+    <div>AWS IoT Core</div>
+    <div>AWS Lambda</div>
+    <div>DynamoDB</div>
+    <div>Cloud Dashboard</div>
+  </div>
+</section>
+
+<section class="action-section">
+  <h2>Report & Alert Panel</h2>
+  <p id="alertMessage">System is monitoring campus environment in real time.</p>
+  <button onclick="downloadReport()">Download Sensor Report</button>
+</section>
+
+<section class="table-section">
+  <h2>Live Sensor Data Log</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Time</th>
+        <th>Temperature</th>
+        <th>Humidity</th>
+        <th>Air Quality</th>
+        <th>Location</th>
+      </tr>
+    </thead>
+    <tbody id="dataLog"></tbody>
+  </table>
+</section>
+
+<footer>
+  <p>Developed by Aaditya Saini</p>
+  <p>B.Tech CSE Cloud Computing & IoT</p>
+  <p>AWS IoT Smart Campus Monitoring System | Version 2.0 | 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
